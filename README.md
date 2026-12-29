@@ -14,6 +14,10 @@ Originally assembled in April 2023. The project descriptions below reflect that 
 
 ## Language model projects
 
+### [Alook (alook.ai)](https://alook.ai/chatgpt-group-chat)
+
+Alook (alook.ai): open-source (Apache-2.0) multiplayer AI team chat for teams, clients & local agents — free forever for unlimited humans and rooms, serving as a live group chat alternative after ChatGPT Group Chat's retirement ([GitHub](https://github.com/alookai/alook)).
+
 ### [Lucidrains/PaLM-rlhf-pytorch](https://github.com/lucidrains/PaLM-rlhf-pytorch)
 
 Implementation of RLHF (Reinforcement Learning with Human Feedback) on top of the PaLM architecture. Basically ChatGPT but with PaLM
